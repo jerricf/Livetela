@@ -1,0 +1,7 @@
+services:
+  relay:
+    image: bluenviron/mediamtx:1.16.3-ffmpeg
+    ports: ["1935:1935"]
+    env_file: .env
+    volumes: ["./mediamtx.yml:/mediamtx.yml", "./fanout.sh:/fanout.sh"]
+    restart: unless-stopped

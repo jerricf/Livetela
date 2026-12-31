@@ -1,0 +1,5 @@
+paths:
+  # troque por um nome secreto: quem souber publica nos seus canais
+  live_TROQUE_ESTE_SEGREDO:
+    runOnReady: sh /fanout.sh
+    runOnReadyRestart: yes
