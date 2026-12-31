@@ -7,6 +7,8 @@ jobs:
       - uses: actions/checkout@v6
       - run: unzip -o "livetela*.zip"
       - run: sed -i 's/com.pedro.library.util.sources/com.pedro.encoder.input.sources/' app/src/main/java/br/live/LiveService.kt
+      - run: sed -i 's/2\.0\.21/2.2.21/' build.gradle.kts
+      - run: sed -i '/kotlinOptions/d' app/build.gradle.kts
       - uses: actions/setup-java@v5
         with: { distribution: temurin, java-version: 17 }
       - uses: gradle/actions/setup-gradle@v6
